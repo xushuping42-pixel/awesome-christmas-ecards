@@ -1,26 +1,33 @@
-# Awesome Christmas E-Cards 🎄
+# Awesome Christmas E-Cards
 
-Choose a Christmas card by what you want to send. This community-editable directory includes commercial services and independent projects. Each tool has its own terms.
+[简体中文](README.zh-CN.md) · [Browse the directory](https://xushuping42-pixel.github.io/awesome-christmas-ecards/index.html)
 
-## Quick comparison
+![Winter mail](cover.jpg)
 
-| What you want to send | Tool | What you can customize |
-| --- | --- | --- |
-| A photo card with your own layout | [Adobe Express](https://www.adobe.com/express/create/card/christmas) | Start from a template and adjust text, photos and graphics. |
-| A card you can print or share online | [Greetings Island](https://www.greetingsisland.com/cards/holidays/christmas) | Choose a design and personalize the greeting. |
-| One card signed by a group | [Sendwishonline](https://sendwishonline.com/en/group-cards/christmas) | Invite contributors to add messages, photos and GIFs. |
-| A letter that opens into an interactive tree | [WarmNoel · Dear You (冬日来信)](https://warmnoel.com/) | Edit the letter, add up to six photos and adjust the WebGL tree lights and snow. Export HTML or PNG. |
+## Design & print
 
-## Before you send
+- [Adobe Express](https://www.adobe.com/express/create/card/christmas) — Arrange photos and type on a template.
+- [Greetings Island](https://www.greetingsisland.com/cards/holidays/christmas) — Personalize a card to print or share online.
+- [Paperless Post](https://www.paperlesspost.com/cards/category/christmas-cards/classic-traditional) — Browse traditional Christmas designs for digital delivery.
+- [PosterMyWall](https://www.postermywall.com/index.php/g/christmas-greeting-cards/all) — Adapt a Christmas greeting template with your own text.
 
-- **Printing at home** — Check the paper size and preview the fold before printing multiple copies.
-- **Collecting signatures** — Share the contributor link privately and give everyone a deadline.
-- **Sending an interactive file** — Test the HTML in a browser. If your recipient's email service blocks HTML attachments, send a PNG for a still preview.
+## Group signatures
 
-## How entries are selected
+- [GroupGreeting](https://www.groupgreeting.com/card/new/holiday-cards/group-cards) — Collect signatures from a remote team.
+- [Sendwishonline](https://sendwishonline.com/en/group-cards/christmas) — Gather messages, photos and GIFs from friends.
 
-Each entry links directly to a Christmas card collection or editor and describes a specific use case. Entries appear alphabetically by tool name. Check the provider's page for current pricing and account requirements.
+## Interactive letter
 
-**Disclosure** — The maintainer of this list also works on WarmNoel.
+- [WarmNoel · 冬日来信](https://warmnoel.com/) — Write a letter and decorate a WebGL tree with up to six photos. Save as HTML or PNG.
 
-[Suggest a tool or correction](CONTRIBUTING.md) · [Directory license](LICENSE)
+## Open-source trees · MIT
+
+- [anvaka / atree](https://github.com/anvaka/atree) — Explore a small JavaScript Christmas tree project.
+- [sfi0zy / christmas-tree](https://github.com/sfi0zy/christmas-tree) — Study a basic Three.js tree example.
+- [Timo8848 / Gesture Tree](https://github.com/Timo8848/gesture-Christmas_tree-3d_with_photo) — Control a 3D particle tree with hand gestures.
+
+---
+
+The curator also works on WarmNoel. Check each provider for prices and account requirements.
+
+[Contribute](CONTRIBUTING.md) · [CC BY 4.0](LICENSE)
